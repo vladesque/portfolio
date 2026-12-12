@@ -1,28 +1,446 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>Vlad — Portfolio</title>
-  <style>
-    body { font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial; margin: 40px; }
-    a { display: inline-block; margin-right: 12px; }
-    .card { border: 1px solid #ddd; border-radius: 12px; padding: 16px; margin: 12px 0; }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="view-transition" content="same-origin">
+<title>Vlad Sedykh | Video Producer & Editor | Portfolio</title>
+<meta name="description" content="Video producer and editor. Post-production credits at Saturday Night Live, Spotify/WSJ, and Homes.com. Available for freelance, contract, and full-time work.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Vlad Sedykh | Video Producer & Editor">
+<meta property="og:description" content="Video producer and editor. Post-production credits at Saturday Night Live, Spotify/WSJ, and Homes.com. Available for freelance, contract, and full-time work.">
+<meta property="og:image" content="https://vladesque.github.io/port/og-image.jpg">
+<meta property="og:url" content="https://vladesque.github.io/port/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://vladesque.github.io/port/">
+<meta property="og:site_name" content="Vlad Sedykh — Portfolio">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Vlad Sedykh — Multimedia Producer &amp; Editor">
+<meta name="twitter:image" content="https://vladesque.github.io/port/og-image.jpg">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon.png" type="image/png" sizes="64x64">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Mono:wght@400;500&family=Figtree:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="base.css">
+<link rel="stylesheet" href="styles.css">
 </head>
-<body>
-  <h1>Vlad Sedykh</h1>
-  <p>Producer / Video Editor — Social & Marketing</p>
+<body data-page="home">
+<a class="skip-link" href="#main">Skip to content</a>
 
-  <p>
-    <a href="./real-estate.html">Real Estate</a>
-    <a href="./game.html">Play Game</a>
-    <a href="mailto:your@email.com">Email</a>
-  </p>
+<div class="ambient" aria-hidden="true">
+  <div class="ambient-shape ambient-shape-1"></div>
+  <div class="ambient-shape ambient-shape-2"></div>
+  <div class="ambient-shape ambient-shape-3"></div>
+</div>
+<div class="ambient-grain" aria-hidden="true"></div>
 
-  <div class="card">
-    <h2>Featured Work</h2>
-    <p>This is a temporary homepage so GitHub Pages shows something other than the README.</p>
+<!-- NAV -->
+<nav class="site-nav" aria-label="Primary">
+  <a class="nav-logo" href="index.html">VS — Portfolio</a>
+  <button class="nav-toggle" type="button" aria-controls="nav-menu" aria-expanded="false" aria-label="Open menu">
+    <span></span><span></span><span></span>
+  </button>
+  <ul class="nav-links" id="nav-menu">
+    <li><a href="#reel">Reel</a></li>
+    <li><a href="#bio">About</a></li>
+    <li class="nav-dropdown">
+      <a href="#work">Work</a>
+      <div class="nav-dropdown-menu">
+        <a href="ai-video-editing.html">AI Video Editing</a>
+        <a href="homes-com.html">Homes.com</a>
+        <a href="real-estate.html">Real Estate</a>
+        <a href="social-media.html">Social Media</a>
+        <a href="social-pitch-deck.html">Social Pitch Deck</a>
+      </div>
+    </li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<main id="main">
+<!-- HERO -->
+<div class="hero">
+  <div class="hero-orb hero-orb-1"></div>
+  <div class="hero-orb hero-orb-2"></div>
+  <div class="hero-orb hero-orb-3"></div>
+  <div class="piece piece-hero-1"></div>
+  <div class="piece piece-hero-2"></div>
+  <div class="piece piece-hero-3"></div>
+  <div class="hero-grain"></div>
+  <div class="hero-vertical-label" aria-hidden="true">EST. 2018 · NYC</div>
+  <div class="hero-left">
+    <div class="hero-eyebrow">
+      <div class="eyebrow-line"></div>
+      <span class="eyebrow-text">Multimedia Producer · Editor</span>
+    </div>
+    <h1>Vlad<br><em>Sedykh</em></h1>
+    <p class="hero-subtitle">
+      A multimedia producer and editor. I've worked in post-production on <em>Saturday Night Live</em>, produced the daily episode of <em>The Journal</em> podcast from The Wall Street Journal and Spotify, and produced branded video at Homes.com.
+    </p>
+    <div class="hero-actions">
+      <a class="btn-primary" href="#reel">
+        <svg width="14" height="14" viewBox="0 0 14 14" fill="currentColor"><polygon points="3,1 13,7 3,13"/></svg>
+        Watch Reel
+      </a>
+      <a class="btn-ghost" href="#work">Browse Work →</a>
+    </div>
   </div>
+  <div class="hero-right">
+    <div class="hero-img-wrap">
+      <picture>
+        <source srcset="assets/img/vlad-hero.webp" type="image/webp">
+        <img src="assets/img/vlad-hero.jpg" width="1400" height="1867" fetchpriority="high" decoding="async" alt="Black-and-white portrait of Vlad Sedykh wearing a cap and sunglasses, photographed outside a modern building">
+      </picture>
+      <div class="hero-img-overlay"></div>
+    </div>
+  </div>
+  <div class="hero-stats">
+    <div class="stat">
+      <span class="stat-num">8+</span>
+      <span class="stat-label">Years in Production</span>
+    </div>
+    <div class="stat">
+      <span class="stat-num">3</span>
+      <span class="stat-label">SNL Seasons</span>
+    </div>
+    <div class="stat">
+      <span class="stat-num">15+</span>
+      <span class="stat-label">Videos a Month</span>
+    </div>
+  </div>
+</div>
+
+<!-- REEL -->
+<div class="reel-section" id="reel">
+  <div class="piece piece-reel-1"></div>
+  <div class="piece piece-reel-2"></div>
+  <div class="piece piece-reel-3"></div>
+  <div class="section-label"><span>00 — Showreel</span></div>
+  <div class="reel-head reveal">
+    <h2>A reel of<br><em>recent work</em></h2>
+    <p>A short cut pulled from broadcast, branded, real estate, and social projects. Cut in Premiere Pro and DaVinci Resolve.</p>
+  </div>
+  <div class="reel-frame reveal">
+    <div class="reel-bar">
+      <span class="reel-bar-tag"><span class="reel-rec"></span>Showreel</span>
+      <span class="reel-bar-meta">2025 · 16:9 · ~01:30</span>
+    </div>
+    <div class="reel-wrapper">
+      <iframe loading="lazy"
+        title="Vlad Sedykh — 2025 showreel"
+        src="https://player.vimeo.com/video/1068709745?autoplay=0&title=0&byline=0&portrait=0"
+        width="100%"
+        frameborder="0"
+        allow="autoplay; fullscreen; picture-in-picture"
+        allowfullscreen>
+      </iframe>
+      <div class="reel-scanline"></div>
+    </div>
+    <div class="reel-caption">
+      <span>Vlad Sedykh — Multimedia Producer &amp; Editor</span>
+      <a href="#work">Browse full projects →</a>
+    </div>
+  </div>
+</div>
+
+<!-- BIO -->
+<section id="bio">
+  <div class="piece piece-bio-1"></div>
+  <div class="piece piece-bio-2"></div>
+  <div class="piece piece-bio-3"></div>
+  <div class="section-label"><span>01 — About</span></div>
+  <div class="bio-grid reveal">
+    <div class="bio-left">
+      <h2>The story<br><em>behind the cut</em></h2>
+    </div>
+    <div class="bio-text">
+      <p>I'm Vlad, a multimedia producer and editor. I've worked in post-production on <strong>Saturday Night Live</strong>, first as a Post-Production Assistant and later as a <strong>Production Coordinator</strong>. Before that I produced the daily episode of <em>The Journal</em> podcast from The Wall Street Journal and Spotify, and more recently I've produced branded and editorial video at Homes.com.</p>
+      <p>Most of my work lives in <strong>Premiere Pro</strong> and <strong>DaVinci Resolve</strong>. I'm used to running ten to fifteen projects at once and delivering on daily and weekly deadlines, whether that's a live broadcast, a daily news podcast, or a batch of branded cuts. I start with the story, use transcript-led assembly to get to a first cut fast, then finish by hand: pacing, sound, graphics, and a version for every channel the piece needs to live on.</p>
+    </div>
+  </div>
+</section>
+
+<!-- TIMELINE -->
+<section id="timeline">
+  <div class="piece piece-timeline-1"></div>
+  <div class="piece piece-timeline-2"></div>
+  <div class="piece piece-timeline-3"></div>
+  <div class="section-label"><span>02 — Career</span></div>
+  <h2 class="reveal">Where I've<br><em>worked</em></h2>
+  <div class="timeline reveal-stagger">
+
+    <div class="timeline-item">
+      <div class="timeline-date">Sep 2019 – May 2022</div>
+      <div class="timeline-line"><div class="timeline-dot"></div></div>
+      <div class="timeline-content">
+        <h3>NBCUniversal — Saturday Night Live<span class="timeline-role">Post-Production Assistant</span></h3>
+        <ul class="timeline-bullets">
+          <li>Supported post-production workflow for a weekly live television broadcast</li>
+          <li>Cut and prepped video assets under tight weekly deadlines across 3 seasons</li>
+          <li>Coordinated with writers, producers, and edit teams to ensure on-time delivery</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="timeline-item">
+      <div class="timeline-date">Jul 2022 – Dec 2022</div>
+      <div class="timeline-line"><div class="timeline-dot"></div></div>
+      <div class="timeline-content">
+        <h3>Spotify / Wall Street Journal — The Journal<span class="timeline-role">Podcast Production Intern</span></h3>
+        <ul class="timeline-bullets">
+          <li>Worked on the daily production of The Journal, one of the most-listened-to news podcasts</li>
+          <li>Handled audio edits, clip assembly, and delivery for daily episodes</li>
+          <li>Kept episodes consistent and on schedule under a daily publishing deadline</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="timeline-item">
+      <div class="timeline-date">Jan 2023 – Dec 2023</div>
+      <div class="timeline-line"><div class="timeline-dot"></div></div>
+      <div class="timeline-content">
+        <h3>NBCUniversal — Saturday Night Live<span class="timeline-role">Production Coordinator</span></h3>
+        <ul class="timeline-bullets">
+          <li>Coordinated production logistics and cross-department communication for SNL's 49th season</li>
+          <li>Managed scheduling, asset tracking, and vendor coordination across weekly live shows</li>
+          <li>Served as primary operational liaison between production, post, talent, and network</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="timeline-item">
+      <div class="timeline-date">Jan 2024 – Mar 2026</div>
+      <div class="timeline-line"><div class="timeline-dot"></div></div>
+      <div class="timeline-content">
+        <h3>CoStar Group — Homes.com<span class="timeline-role">Video Editor & Producer</span></h3>
+        <ul class="timeline-bullets">
+          <li>Delivered around 15 finished videos a month across promotional and educational work</li>
+          <li>Ran 10 to 15 projects at once through every stage of post-production</li>
+          <li>Handled the full edit, from ingest to final delivery</li>
+          <li>Edited and produced branded video for social, web, and marketing</li>
+          <li>Recut longer footage into shorter versions for different channels</li>
+        </ul>
+      </div>
+    </div>
+
+
+    <div class="timeline-item">
+      <div class="timeline-date">May 2018 – Present</div>
+      <div class="timeline-line"><div class="timeline-dot"></div></div>
+      <div class="timeline-content">
+        <span class="timeline-label">Ongoing</span>
+        <h3>Freelance Videographer, Editor & Director</h3>
+        <ul class="timeline-bullets">
+          <li>Directing, shooting, and editing video content for clients across commercial, real estate, and social media verticals</li>
+          <li>End-to-end production from pre-production planning through final delivery</li>
+          <li>Managing client relationships, creative briefs, and project timelines independently</li>
+        </ul>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+  <div class="piece piece-skills-1"></div>
+  <div class="piece piece-skills-2"></div>
+  <div class="piece piece-skills-3"></div>
+  <div class="section-label"><span>03 — Skills</span></div>
+  <h2 class="reveal">Tools &amp;<br><em>workflow</em></h2>
+  <div class="skills-wrap reveal">
+    <div class="skills-group">
+      <h4>Editing & Finishing</h4>
+      <p>Adobe Premiere Pro · DaVinci Resolve · CapCut</p>
+      <span class="skills-note">Primary NLEs across broadcast, branded, and social work</span>
+    </div>
+
+    <div class="skills-group">
+      <h4>Motion & Design</h4>
+      <p>After Effects · Photoshop · Figma</p>
+      <span class="skills-note">Titles, graphics, and layout for video and web</span>
+    </div>
+
+    <div class="skills-group">
+      <h4>Audio</h4>
+      <p>Pro Tools</p>
+      <span class="skills-note">Used in daily podcast production at Spotify / WSJ</span>
+    </div>
+  </div>
+</section>
+
+<!-- WORK -->
+<section id="work">
+  <div class="piece piece-work-1"></div>
+  <div class="piece piece-work-2"></div>
+  <div class="piece piece-work-3"></div>
+  <div class="section-label"><span>04 — Work</span></div>
+  <h2>Selected<br><em>projects</em></h2>
+  <div class="work-grid reveal-stagger">
+    <a class="work-card" href="ai-video-editing.html" data-transition="ai-video-editing">
+      <div class="work-card-media">
+        <img class="work-card-poster" src="assets/work/ai-video-editing/poster.jpg" alt="" width="1280" height="720" loading="lazy" decoding="async">
+        <video class="work-card-loop" data-src="assets/work/ai-video-editing/loop.mp4" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video>
+        <div class="work-card-scrim" aria-hidden="true"></div>
+        <svg class="work-card-glyph" viewBox="0 0 96 96" aria-hidden="true" focusable="false">
+          <rect x="14" y="22" width="68" height="52" rx="4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" pathLength="1"/>
+          <path d="M14 34h6M14 46h6M14 58h6M76 34h6M76 46h6M76 58h6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" pathLength="1"/>
+          <path d="M48 32c1.4 8.6 5.4 12.6 14 14-8.6 1.4-12.6 5.4-14 14-1.4-8.6-5.4-12.6-14-14 8.6-1.4 12.6-5.4 14-14z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" pathLength="1"/>
+          <path d="M66 58c.6 3.4 2.2 5 5.6 5.6-3.4.6-5 2.2-5.6 5.6-.6-3.4-2.2-5-5.6-5.6 3.4-.6 5-2.2 5.6-5.6z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" pathLength="1"/>
+        </svg>
+        <span class="work-card-num" aria-hidden="true">01</span>
+        <span class="work-card-view" aria-hidden="true">View project →</span>
+        <div class="work-card-overlay">
+          <h3>AI Video Editing</h3>
+          <span class="work-card-role">Generative spec ads · Runway · Veo · Sora</span>
+        </div>
+      </div>
+    </a>
+    <a class="work-card" href="homes-com.html" data-transition="homes-com">
+      <div class="work-card-media">
+        <img class="work-card-poster" src="assets/work/homes-com/poster.jpg" alt="" width="1280" height="720" loading="lazy" decoding="async">
+        <video class="work-card-loop" data-src="assets/work/homes-com/loop.mp4" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video>
+        <div class="work-card-scrim" aria-hidden="true"></div>
+        <svg class="work-card-glyph" viewBox="0 0 96 96" aria-hidden="true" focusable="false">
+          <path d="M18 48L48 22l30 26" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" pathLength="1"/>
+          <path d="M26 42v34h44V42" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" pathLength="1"/>
+          <path d="M42 76V58h12v18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" pathLength="1"/>
+          <rect x="30" y="50" width="8" height="8" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" pathLength="1"/>
+          <path d="M62 26v10" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" pathLength="1"/>
+        </svg>
+        <span class="work-card-num" aria-hidden="true">02</span>
+        <span class="work-card-view" aria-hidden="true">View project →</span>
+        <div class="work-card-overlay">
+          <h3>Homes.com</h3>
+          <span class="work-card-role">Editor &amp; Producer · CoStar Group</span>
+        </div>
+      </div>
+    </a>
+    <a class="work-card" href="real-estate.html" data-transition="real-estate">
+      <div class="work-card-media">
+        <img class="work-card-poster" src="assets/work/real-estate/poster.jpg" alt="" width="1280" height="720" loading="lazy" decoding="async">
+        <video class="work-card-loop" data-src="assets/work/real-estate/loop.mp4" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video>
+        <div class="work-card-scrim" aria-hidden="true"></div>
+        <svg class="work-card-glyph" viewBox="0 0 96 96" aria-hidden="true" focusable="false">
+          <path d="M12 78h72" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" pathLength="1"/>
+          <path d="M18 78V50h14v28" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" pathLength="1"/>
+          <path d="M36 78V38h10V30h6v8h6v40" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" pathLength="1"/>
+          <path d="M62 78V56h14v22" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" pathLength="1"/>
+          <path d="M49 30v-8l3-6 3 6v8" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" pathLength="1"/>
+          <path d="M23 56h4M23 64h4M41 46h4M53 46h4M41 56h4M53 56h4M67 62h4M67 70h4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" pathLength="1"/>
+        </svg>
+        <span class="work-card-num" aria-hidden="true">03</span>
+        <span class="work-card-view" aria-hidden="true">View project →</span>
+        <div class="work-card-overlay">
+          <h3>Real Estate</h3>
+          <span class="work-card-role">Property films · New York</span>
+        </div>
+      </div>
+    </a>
+    <a class="work-card" href="social-media.html" data-transition="social-media">
+      <div class="work-card-media">
+        <img class="work-card-poster" src="assets/work/social-media/poster.jpg" alt="" width="1280" height="720" loading="lazy" decoding="async">
+        <video class="work-card-loop" data-src="assets/work/social-media/loop.mp4" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video>
+        <div class="work-card-scrim" aria-hidden="true"></div>
+        <svg class="work-card-glyph" viewBox="0 0 96 96" aria-hidden="true" focusable="false">
+          <rect x="30" y="14" width="36" height="68" rx="7" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" pathLength="1"/>
+          <path d="M43 20h10" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" pathLength="1"/>
+          <path d="M43 40l14 8-14 8z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" pathLength="1"/>
+          <path d="M70 34c3-2 6 0 6 3 0 3-6 7-6 7s-6-4-6-7c0-3 3-5 6-3z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" pathLength="1"/>
+        </svg>
+        <span class="work-card-num" aria-hidden="true">04</span>
+        <span class="work-card-view" aria-hidden="true">View project →</span>
+        <div class="work-card-overlay">
+          <h3>Social Media</h3>
+          <span class="work-card-role">Vertical cuts · Instagram · TikTok · Shorts</span>
+        </div>
+      </div>
+    </a>
+    <a class="work-card" href="social-pitch-deck.html" data-transition="social-pitch-deck">
+      <div class="work-card-media">
+        <img class="work-card-poster" src="assets/work/social-pitch-deck/poster.jpg" alt="" width="1280" height="720" loading="lazy" decoding="async">
+        <div class="work-card-scrim" aria-hidden="true"></div>
+        <span class="work-card-num" aria-hidden="true">05</span>
+        <span class="work-card-view" aria-hidden="true">View deck →</span>
+        <div class="work-card-overlay">
+          <h3>Social Pitch Deck</h3>
+          <span class="work-card-role">Concept pitch · Two reel treatments · Interactive</span>
+        </div>
+      </div>
+    </a>
+  </div>
+</section>
+
+<!-- CTA -->
+<div class="cta-section" id="contact">
+  <div class="section-label" style="justify-content:center; margin-bottom:48px;"><span>05 — Contact</span></div>
+  <h2>Get in<br><em>touch</em></h2>
+  <p>Open to freelance, contract, and full-time work in video production and editing.</p>
+  <div class="cta-actions">
+    <a class="btn-primary" href="contact.html">Get in Touch</a>
+    <a class="btn-ghost" href="vlad-sedykh-resume.pdf" download="Vlad Sedykh — Resume.pdf">Download Résumé ↓</a>
+  </div>
+</div>
+</main>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-contact">
+    <a href="mailto:vladislavsedykh@gmail.com">vladislavsedykh@gmail.com</a>
+    <span class="divider">·</span>
+    <a href="https://www.linkedin.com/in/vladsedykh/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+    <span class="divider">·</span>
+    <a href="vlad-sedykh-resume.pdf" download="Vlad Sedykh — Resume.pdf">Résumé</a>
+  </div>
+  <span class="footer-copy">© 2026 Vlad Sedykh</span>
+  <span class="footer-copy" style="color: var(--accent);">Video Producer & Editor</span>
+</footer>
+
+<script>
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        e.target.classList.add('visible');
+        observer.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.12 });
+
+  document.querySelectorAll('.reveal, .reveal-stagger').forEach(el => observer.observe(el));
+
+  const pulseObserver = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      e.target.classList.toggle('pulsing', e.isIntersecting);
+    });
+  }, { threshold: 0.25 });
+  document.querySelectorAll('.timeline-dot').forEach(el => pulseObserver.observe(el));
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Vlad Sedykh",
+  "alternateName": "Vladislav Sedykh",
+  "jobTitle": "Multimedia Producer & Video Editor",
+  "description": "Video producer and editor with post-production credits at Saturday Night Live, The Journal (WSJ / Spotify), and Homes.com.",
+  "url": "https://vladesque.github.io/port/",
+  "image": "https://vladesque.github.io/port/og-image.jpg",
+  "email": "mailto:vladislavsedykh@gmail.com",
+  "address": { "@type": "PostalAddress", "addressLocality": "New York", "addressRegion": "NY", "addressCountry": "US" },
+  "sameAs": ["https://www.linkedin.com/in/vladsedykh/"],
+  "knowsAbout": ["Video editing", "Post-production", "Adobe Premiere Pro", "DaVinci Resolve", "After Effects", "Pro Tools", "Podcast production"],
+  "alumniOf": [],
+  "worksFor": { "@type": "Organization", "name": "Freelance" }
+}
+</script>
+<script src="work-grid.js" defer></script>
+<script src="nav.js" defer></script>
+<script src="cursor.js" defer></script>
+<script src="transitions.js" defer></script>
+
 </body>
 </html>

@@ -27,9 +27,11 @@
   <link rel="stylesheet" href="base.css" />
   <link rel="stylesheet" href="subpage-theme.css" />
   <style>
-    .fomo-feature { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 24px; }
-    .fomo-player { flex: 1 1 220px; max-width: 280px; min-width: 0; }
-    .fomo-copy { flex: 1 1 260px; max-width: 38ch; line-height: 1.5; }
+    .fomo-feature { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px; }
+    .fomo-player { width: 100%; max-width: 360px; justify-self: center; }
+    .fomo-copy { grid-column: 1 / -1; max-width: 80ch; line-height: 1.5; }
+    @media (max-width: 1000px) { .fomo-feature { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (max-width: 600px) { .fomo-feature { grid-template-columns: minmax(0, 1fr); } }
     .fomo-copy p + p { margin-top: 12px; }
   </style>
 </head>
@@ -89,6 +91,7 @@
           <div class="fomo-player"><div class="video-wrap vertical"><iframe loading="lazy" src="https://www.youtube.com/embed/Z-sHNH8BmHo" title="Fomo — $10,000 or 10 BTC?" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div></div>
           <div class="fomo-player"><div class="video-wrap vertical"><iframe loading="lazy" src="https://www.youtube.com/embed/LjvgS_x4bPQ" title="Fomo — What’s the Worst Thing an Ex Did to You?" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div></div>
           <div class="fomo-player"><div class="video-wrap vertical"><iframe loading="lazy" src="https://www.youtube.com/embed/JMRQXS7_Hq0" title="Fomo — Campus Street Interviews, Part 3" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div></div>
+          <div class="fomo-player"><div class="video-wrap vertical"><iframe loading="lazy" src="https://www.youtube.com/embed/rfBlAV445j8" title="Fomo — Campus Street Interviews, Part 4" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div></div>
         </article>
         <article class="embed-card" style="grid-column: span 3;"><div class="video-wrap vertical"><iframe loading="lazy" src="https://www.youtube.com/embed/H4grgUsq8Ts" title="30s Apartments.com Social Media Concept" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div></article>
         <article class="embed-card" style="grid-column: span 3;"><div class="video-wrap vertical"><iframe loading="lazy" src="https://www.youtube.com/embed/EOFJwEdp9u0" title="Homes.com Echo Park" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div></article>
